@@ -9,7 +9,7 @@ look. Each one works on its own; together they share one way of drawing, so they
 
 | Addon | What it does | Ashita v4 | Windower 4 |
 |---|---|---|---|
-| [xihdui](https://github.com/petreman/xihdui) | Sharp, high-resolution text and interface: names, damage numbers, menus, windows, the compass and title screens at your screen's resolution, without changing any game file | yes | not yet |
+| [xihdui](https://github.com/petreman/xihdui) | Sharp, high-resolution text and interface: names, damage numbers, menus, windows, the compass and title screens at your screen's resolution, without changing any game file | yes | yes |
 | [ximap](https://github.com/petreman/ximap) | A minimap that looks like it belongs in the game: the game's own maps, in a window like the game's | yes | yes |
 | [xirange](https://github.com/petreman/xirange) | How far away your target is, coloured for ranged attacks, magic and abilities, in the game's Target window | yes | yes |
 | [xiperf](https://github.com/petreman/xiperf) | Performance fixes: shorter loading freezes, fewer hitches, steadier frame rates in busy towns | yes | yes |
