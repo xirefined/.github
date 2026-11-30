@@ -9,13 +9,13 @@ look. Each one works on its own; together they share one way of drawing, so they
 
 | Addon | What it does | Ashita v4 | Windower 4 |
 |---|---|---|---|
-| [xihdui](https://github.com/petreman/xihdui) | Sharp, high-resolution text and interface: names, damage numbers, menus, windows, the compass and title screens at your screen's resolution, without changing any game file | yes | yes |
-| [ximap](https://github.com/petreman/ximap) | A minimap that looks like it belongs in the game: the game's own maps, in a window like the game's | yes | yes |
-| [xirange](https://github.com/petreman/xirange) | How far away your target is, coloured for ranged attacks, magic and abilities, in the game's Target window | yes | yes |
-| [xiperf](https://github.com/petreman/xiperf) | Performance fixes: shorter loading freezes, fewer hitches, steadier frame rates in busy towns | yes | yes |
-| [xiwide](https://github.com/petreman/xiwide) | The 3D picture in the shape of your screen, where the game builds it for 4:3 | yes | yes |
-| [imguiscale](https://github.com/petreman/imguiscale) | Ashita's windows and every addon's settings window readable on high-resolution screens | yes | no (Ashita's windows only) |
-| [xikeys](https://github.com/petreman/xikeys) | The game's **+** and **5** shortcuts on a keyboard without a numeric keypad | yes | yes |
+| [xihdui](https://github.com/xirefined/xihdui) | Sharp, high-resolution text and interface: names, damage numbers, menus, windows, the compass and title screens at your screen's resolution, without changing any game file | yes | yes |
+| [ximap](https://github.com/xirefined/ximap) | A minimap that looks like it belongs in the game: the game's own maps, in a window like the game's | yes | yes |
+| [xirange](https://github.com/xirefined/xirange) | How far away your target is, coloured for ranged attacks, magic and abilities, in the game's Target window | yes | yes |
+| [xiperf](https://github.com/xirefined/xiperf) | Performance fixes: shorter loading freezes, fewer hitches, steadier frame rates in busy towns | yes | yes |
+| [xiwide](https://github.com/xirefined/xiwide) | The 3D picture in the shape of your screen, where the game builds it for 4:3 | yes | yes |
+| [imguiscale](https://github.com/xirefined/imguiscale) | Ashita's windows and every addon's settings window readable on high-resolution screens | yes | no (Ashita's windows only) |
+| [xikeys](https://github.com/xirefined/xikeys) | The game's **+** and **5** shortcuts on a keyboard without a numeric keypad | yes | yes |
 
 ## Install
 
@@ -43,7 +43,7 @@ Each addon is installed on its own, from its own page's Releases (the steps are 
 ## Versions that work together
 
 The addons talk to each other through a small written contract (xihdui's
-[docs/PROTOCOL.md](https://github.com/petreman/xihdui/blob/main/docs/PROTOCOL.md)). These versions or later work
+[docs/PROTOCOL.md](https://github.com/xirefined/xihdui/blob/main/docs/PROTOCOL.md)). These versions or later work
 together; older ones still load beside newer ones and fall back to working alone.
 
 | Addon | Version |
