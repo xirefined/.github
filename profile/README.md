@@ -1,4 +1,3 @@
-Addons that make FINAL FANTASY XI look and run better on modern PCs, without losing its original feel.
 For Ashita v4 and Windower 4.
 
 | Addon | What it does | Ashita | Windower |
