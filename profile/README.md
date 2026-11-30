@@ -2,7 +2,7 @@ For Ashita v4 and Windower 4.
 
 | Addon | What it does | Ashita | Windower |
 |---|---|---|---|
-| [xihdui](https://github.com/xirefined/xihdui) | The whole interface in HD: sharp text, and menus, windows, icons, nameplates and the compass redrawn to match the game's own art, with a UI scale for 1440p and 4K | yes | yes |
+| [xihdui](https://github.com/xirefined/xihdui) | The whole interface in HD: sharp text, menus, windows, icons, and nameplates redrawn to match the game's own art | yes | yes |
 | [ximap](https://github.com/xirefined/ximap) | A minimap made from the game's own maps, in a window like the game's | yes | yes |
 | [xirange](https://github.com/xirefined/xirange) | Distance to your target, coloured for ranged attacks and magic, in the Target window | yes | yes |
 | [xiperf](https://github.com/xirefined/xiperf) | Shorter loading freezes, fewer hitches, steadier frame rates in busy towns | yes | yes |
