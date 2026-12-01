@@ -9,9 +9,9 @@ look. Each one works on its own; together they share one way of drawing, so they
 
 | Addon | What it does | Ashita v4 | Windower 4 |
 |---|---|---|---|
-| [xihdui](https://github.com/xirefined/xihdui) | Sharp, high-resolution text and interface: names, damage numbers, menus, windows, the compass and title screens at your screen's resolution, without changing any game file | yes | yes |
-| [ximap](https://github.com/xirefined/ximap) | A minimap that looks like it belongs in the game: the game's own maps, in a window like the game's | yes | yes |
-| [xirange](https://github.com/xirefined/xirange) | How far away your target is, coloured for ranged attacks, magic and abilities, in the game's Target window | yes | yes |
+| [xihdui](https://github.com/xirefined/xihdui) | Sharp, high-resolution text and interface | yes | yes |
+| [ximap](https://github.com/xirefined/ximap) | A minimap drawn as a real FINAL FANTASY XI window, with the game's own maps | yes | yes |
+| [xirange](https://github.com/xirefined/xirange) | How far away your target is, coloured so you can tell at a glance whether you're in range | yes | yes |
 | [xiperf](https://github.com/xirefined/xiperf) | Performance fixes: shorter loading freezes, fewer hitches, steadier frame rates in busy towns | yes | yes |
 | [xiwide](https://github.com/xirefined/xiwide) | Fixes the stretched 3D picture on wide screens, so characters and buildings are their right width | yes | yes |
 | [imguiscale](https://github.com/xirefined/imguiscale) | Ashita's windows and every addon's settings window readable on high-resolution screens | yes | no (Ashita's windows only) |
