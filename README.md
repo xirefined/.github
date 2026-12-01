@@ -13,13 +13,18 @@ look. Each one works on its own; together they share one way of drawing, so they
 | [ximap](https://github.com/xirefined/ximap) | A minimap that looks like it belongs in the game: the game's own maps, in a window like the game's | yes | yes |
 | [xirange](https://github.com/xirefined/xirange) | How far away your target is, coloured for ranged attacks, magic and abilities, in the game's Target window | yes | yes |
 | [xiperf](https://github.com/xirefined/xiperf) | Performance fixes: shorter loading freezes, fewer hitches, steadier frame rates in busy towns | yes | yes |
-| [xiwide](https://github.com/xirefined/xiwide) | The 3D picture in the shape of your screen, where the game builds it for 4:3 | yes | yes |
+| [xiwide](https://github.com/xirefined/xiwide) | Fixes the stretched 3D picture on wide screens, so characters and buildings are their right width | yes | yes |
 | [imguiscale](https://github.com/xirefined/imguiscale) | Ashita's windows and every addon's settings window readable on high-resolution screens | yes | no (Ashita's windows only) |
 | [xikeys](https://github.com/xirefined/xikeys) | The game's **+** and **5** shortcuts on a keyboard without a numeric keypad | yes | yes |
 
 ## Install
 
-Each addon is installed on its own, from its own page's Releases (the steps are in its README). To use them together:
+Each addon is installed on its own, from its own page's Releases (the steps are in its README).
+
+Like every addon that changes the game, these are outside Square Enix's terms of service: use them at your own risk.
+Private servers have their own rules for addons, so check yours first.
+
+To use them together:
 
 <!-- xirefined:load (the same in every xirefined README; xihdui's tools/suite.py checks it) -->
 - Works on its own, and with the rest of the suite: xihdui, ximap, xirange, xiperf, xiwide, imguiscale, xikeys. To load
@@ -62,13 +67,13 @@ together; older ones still load beside newer ones and fall back to working alone
   addon puts the game back as it was.
 - **One command each,** its long name or a short one (`/xihdui` or `/xh`, `/ximap` or `/xm`, `/xirange` or `/xr`,
   `/xiperf` or `/xp`, `/xiwide` or `/xw`, `/xikeys` or `/xk`, `/imguiscale`); on Ashita most open a settings window.
-- **Update checks:** once a day each addon looks for a newer release on GitHub and tells you; it never downloads or
-  installs anything by itself. Each can be switched off.
+- **Update checks:** on Ashita, once a day each addon looks for a newer release on GitHub and tells you. It reads
+  only the version number, never downloads or installs anything, and can be switched off. Windower's builds have
+  no update check.
 - **Bug reports:** each addon's `report` command puts what an issue needs on the clipboard (no paths or names).
 - **Graphics setups:** the addons that draw (xihdui, ximap, xiperf) are tested on Windows' own Direct3D 8, DXVK,
   d3d8to9 and dgVoodoo2.
 
-Like every addon that changes the game, these are outside Square Enix's terms of service. Use them at your own risk.
 
 ## Licence
 
